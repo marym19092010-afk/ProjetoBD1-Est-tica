@@ -2,6 +2,7 @@
 
 Projeto desenvolvido para a disciplina de Banco de Dados 1 (BD1), consistindo em uma aplicação web completa para gerenciamento e agendamento de serviços estéticos, integrando front-end, back-end em Python e banco de dados relacional MySQL.
 
+[Assista à apresentação](https://youtu.be/XcRDVY-W8w8?si=5mfX56OvCXHLs4Og).
 
 ##  Funcionalidades
 
